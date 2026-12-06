@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "owner": "AincFh",
-  "generatedAt": "2026-12-05T12:27:24Z",
-  "runUrl": "https://github.com/AincFh/dev-control-center/actions/runs/47519406918",
+  "generatedAt": "2026-12-06T12:23:48Z",
+  "runUrl": "https://github.com/AincFh/dev-control-center/actions/runs/47648736071",
   "source": "real_chromium_public_games",
   "browser": "Chromium / Selenium / fresh profile per game",
   "results": [
@@ -10,7 +10,7 @@
       "id": "bistro",
       "repo": "cozy-bistro-sim",
       "status": "pass",
-      "elapsedMs": 12627,
+      "elapsedMs": 17936,
       "checks": [
         {
           "id": "interaction",
@@ -61,8 +61,8 @@
         "bistro-mobile.png"
       ],
       "navigation": {
-        "domContentLoadedMs": 77,
-        "loadEventMs": 78,
+        "domContentLoadedMs": 45,
+        "loadEventMs": 46,
         "resourceCount": 6
       }
     },
@@ -70,7 +70,7 @@
       "id": "paradise",
       "repo": "paradise-isle",
       "status": "pass",
-      "elapsedMs": 4472,
+      "elapsedMs": 3658,
       "checks": [
         {
           "id": "bootstrap",
@@ -109,8 +109,8 @@
         "paradise-mobile.png"
       ],
       "navigation": {
-        "domContentLoadedMs": 67,
-        "loadEventMs": 68,
+        "domContentLoadedMs": 57,
+        "loadEventMs": 58,
         "resourceCount": 2
       }
     },
@@ -118,7 +118,7 @@
       "id": "wildlands",
       "repo": "wildlands-anglerfishing-world-3d",
       "status": "pass",
-      "elapsedMs": 17462,
+      "elapsedMs": 14304,
       "checks": [
         {
           "id": "webgl",
@@ -157,8 +157,8 @@
         "wildlands-mobile.png"
       ],
       "navigation": {
-        "domContentLoadedMs": 1146,
-        "loadEventMs": 3831,
+        "domContentLoadedMs": 972,
+        "loadEventMs": 3089,
         "resourceCount": 45
       }
     },
@@ -166,7 +166,7 @@
       "id": "fishing",
       "repo": "fishing-world-3d",
       "status": "pass",
-      "elapsedMs": 19126,
+      "elapsedMs": 14915,
       "checks": [
         {
           "id": "webgl",
@@ -199,8 +199,8 @@
         "fishing-mobile.png"
       ],
       "navigation": {
-        "domContentLoadedMs": 9628,
-        "loadEventMs": 9628,
+        "domContentLoadedMs": 7839,
+        "loadEventMs": 7839,
         "resourceCount": 8
       }
     },
@@ -208,7 +208,7 @@
       "id": "factory",
       "repo": "Midnight-Factory",
       "status": "pass",
-      "elapsedMs": 4448,
+      "elapsedMs": 3786,
       "checks": [
         {
           "id": "interaction",
@@ -253,8 +253,8 @@
         "factory-mobile.png"
       ],
       "navigation": {
-        "domContentLoadedMs": 566,
-        "loadEventMs": 808,
+        "domContentLoadedMs": 434,
+        "loadEventMs": 699,
         "resourceCount": 6
       }
     },
@@ -262,7 +262,7 @@
       "id": "citylife",
       "repo": "City-of-Small-Chances",
       "status": "pass",
-      "elapsedMs": 58320,
+      "elapsedMs": 47985,
       "checks": [
         {
           "id": "webgl",
@@ -295,8 +295,8 @@
         "citylife-mobile.png"
       ],
       "navigation": {
-        "domContentLoadedMs": 1199,
-        "loadEventMs": 4895,
+        "domContentLoadedMs": 1342,
+        "loadEventMs": 4278,
         "resourceCount": 127
       }
     },
@@ -304,7 +304,7 @@
       "id": "mori",
       "repo": "Tamagochi---Open-Source-Game",
       "status": "pass",
-      "elapsedMs": 9709,
+      "elapsedMs": 7524,
       "checks": [
         {
           "id": "bootstrap",
@@ -349,8 +349,8 @@
         "mori-mobile.png"
       ],
       "navigation": {
-        "domContentLoadedMs": 78,
-        "loadEventMs": 79,
+        "domContentLoadedMs": 79,
+        "loadEventMs": 80,
         "resourceCount": 9
       }
     },
@@ -358,7 +358,7 @@
       "id": "qube",
       "repo": "qubecraft",
       "status": "pass",
-      "elapsedMs": 37821,
+      "elapsedMs": 36306,
       "checks": [
         {
           "id": "bootstrap",
@@ -403,8 +403,8 @@
         "qube-mobile.png"
       ],
       "navigation": {
-        "domContentLoadedMs": 836,
-        "loadEventMs": 1177,
+        "domContentLoadedMs": 740,
+        "loadEventMs": 1001,
         "resourceCount": 19
       }
     },
@@ -412,7 +412,7 @@
       "id": "cimulity",
       "repo": "cimulity",
       "status": "pass",
-      "elapsedMs": 5605,
+      "elapsedMs": 5742,
       "checks": [
         {
           "id": "bootstrap",
@@ -451,8 +451,8 @@
         "cimulity-mobile.png"
       ],
       "navigation": {
-        "domContentLoadedMs": 426,
-        "loadEventMs": 638,
+        "domContentLoadedMs": 367,
+        "loadEventMs": 544,
         "resourceCount": 20
       }
     },
@@ -460,7 +460,7 @@
       "id": "spacefortress",
       "repo": "spacefortress",
       "status": "pass",
-      "elapsedMs": 49563,
+      "elapsedMs": 15576,
       "checks": [
         {
           "id": "bootstrap",
@@ -499,8 +499,8 @@
         "spacefortress-mobile.png"
       ],
       "navigation": {
-        "domContentLoadedMs": 836,
-        "loadEventMs": 837,
+        "domContentLoadedMs": 1145,
+        "loadEventMs": 1145,
         "resourceCount": 138
       }
     }
