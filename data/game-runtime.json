@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "owner": "AincFh",
-  "generatedAt": "2026-12-10T18:44:51Z",
-  "runUrl": "https://github.com/AincFh/dev-control-center/actions/runs/48619386517",
+  "generatedAt": "2026-12-11T20:00:32Z",
+  "runUrl": "https://github.com/AincFh/dev-control-center/actions/runs/48863529630",
   "source": "real_chromium_public_games",
   "browser": "Chromium / Selenium / fresh profile per game",
   "results": [
@@ -10,7 +10,7 @@
       "id": "bistro",
       "repo": "cozy-bistro-sim",
       "status": "pass",
-      "elapsedMs": 19838,
+      "elapsedMs": 19702,
       "checks": [
         {
           "id": "interaction",
@@ -61,8 +61,8 @@
         "bistro-mobile.png"
       ],
       "navigation": {
-        "domContentLoadedMs": 35,
-        "loadEventMs": 35,
+        "domContentLoadedMs": 63,
+        "loadEventMs": 64,
         "resourceCount": 6
       }
     },
@@ -70,7 +70,7 @@
       "id": "paradise",
       "repo": "paradise-isle",
       "status": "pass",
-      "elapsedMs": 2996,
+      "elapsedMs": 4028,
       "checks": [
         {
           "id": "bootstrap",
@@ -109,8 +109,8 @@
         "paradise-mobile.png"
       ],
       "navigation": {
-        "domContentLoadedMs": 38,
-        "loadEventMs": 38,
+        "domContentLoadedMs": 78,
+        "loadEventMs": 78,
         "resourceCount": 2
       }
     },
@@ -118,7 +118,7 @@
       "id": "wildlands",
       "repo": "wildlands-anglerfishing-world-3d",
       "status": "pass",
-      "elapsedMs": 12273,
+      "elapsedMs": 17536,
       "checks": [
         {
           "id": "webgl",
@@ -157,8 +157,8 @@
         "wildlands-mobile.png"
       ],
       "navigation": {
-        "domContentLoadedMs": 636,
-        "loadEventMs": 2386,
+        "domContentLoadedMs": 733,
+        "loadEventMs": 3181,
         "resourceCount": 45
       }
     },
@@ -166,7 +166,7 @@
       "id": "fishing",
       "repo": "fishing-world-3d",
       "status": "pass",
-      "elapsedMs": 7652,
+      "elapsedMs": 10182,
       "checks": [
         {
           "id": "webgl",
@@ -199,8 +199,8 @@
         "fishing-mobile.png"
       ],
       "navigation": {
-        "domContentLoadedMs": 1650,
-        "loadEventMs": 1650,
+        "domContentLoadedMs": 650,
+        "loadEventMs": 1041,
         "resourceCount": 8
       }
     },
@@ -208,7 +208,7 @@
       "id": "factory",
       "repo": "Midnight-Factory",
       "status": "pass",
-      "elapsedMs": 3243,
+      "elapsedMs": 4429,
       "checks": [
         {
           "id": "interaction",
@@ -253,8 +253,8 @@
         "factory-mobile.png"
       ],
       "navigation": {
-        "domContentLoadedMs": 308,
-        "loadEventMs": 412,
+        "domContentLoadedMs": 507,
+        "loadEventMs": 508,
         "resourceCount": 6
       }
     },
@@ -262,7 +262,7 @@
       "id": "citylife",
       "repo": "City-of-Small-Chances",
       "status": "pass",
-      "elapsedMs": 27227,
+      "elapsedMs": 59876,
       "checks": [
         {
           "id": "webgl",
@@ -295,8 +295,8 @@
         "citylife-mobile.png"
       ],
       "navigation": {
-        "domContentLoadedMs": 818,
-        "loadEventMs": 3291,
+        "domContentLoadedMs": 1130,
+        "loadEventMs": 4503,
         "resourceCount": 127
       }
     },
@@ -304,7 +304,7 @@
       "id": "mori",
       "repo": "Tamagochi---Open-Source-Game",
       "status": "pass",
-      "elapsedMs": 7113,
+      "elapsedMs": 15763,
       "checks": [
         {
           "id": "bootstrap",
@@ -349,35 +349,70 @@
         "mori-mobile.png"
       ],
       "navigation": {
-        "domContentLoadedMs": 40,
-        "loadEventMs": 40,
+        "domContentLoadedMs": 66,
+        "loadEventMs": 69,
         "resourceCount": 9
       }
     },
     {
       "id": "qube",
       "repo": "qubecraft",
-      "status": "timeout",
-      "elapsedMs": 20504,
+      "status": "pass",
+      "elapsedMs": 38084,
       "checks": [
         {
           "id": "bootstrap",
           "label": "实际进入世界管理器并配置独立创造模式存档",
-          "status": "timeout",
-          "reason": "TimeoutException: Message: "
+          "status": "pass",
+          "reason": ""
+        },
+        {
+          "id": "interaction",
+          "label": "真实点击创建世界并完成体素沙盒运行初始化",
+          "status": "pass",
+          "reason": ""
+        },
+        {
+          "id": "pause",
+          "label": "真实点击游戏内置触控暂停按钮显示暂停菜单",
+          "status": "pass",
+          "reason": ""
+        },
+        {
+          "id": "save",
+          "label": "实际保存退出并验证刚创建的独立世界仍在列表",
+          "status": "pass",
+          "reason": ""
+        },
+        {
+          "id": "mobile",
+          "label": "390px 手机视口没有水平溢出",
+          "status": "pass",
+          "reason": ""
+        },
+        {
+          "id": "console",
+          "label": "没有未捕获的第一方脚本错误",
+          "status": "pass",
+          "reason": ""
         }
       ],
-      "message": "TimeoutException: Message:  | {\"mode\": \"title\", \"route\": \"/qubecraft/\", \"screen\": \"worlds\", \"title\": \"QubeCraft\", \"viewport\": [1280, 697]}",
+      "message": "",
       "screenshots": [
-        "qube-failure.png"
+        "qube-game.png",
+        "qube-mobile.png"
       ],
-      "navigation": null
+      "navigation": {
+        "domContentLoadedMs": 810,
+        "loadEventMs": 1155,
+        "resourceCount": 19
+      }
     },
     {
       "id": "cimulity",
       "repo": "cimulity",
       "status": "pass",
-      "elapsedMs": 4201,
+      "elapsedMs": 6438,
       "checks": [
         {
           "id": "bootstrap",
@@ -416,8 +451,8 @@
         "cimulity-mobile.png"
       ],
       "navigation": {
-        "domContentLoadedMs": 385,
-        "loadEventMs": 432,
+        "domContentLoadedMs": 375,
+        "loadEventMs": 556,
         "resourceCount": 20
       }
     },
@@ -425,7 +460,7 @@
       "id": "spacefortress",
       "repo": "spacefortress",
       "status": "pass",
-      "elapsedMs": 16969,
+      "elapsedMs": 47651,
       "checks": [
         {
           "id": "bootstrap",
@@ -464,8 +499,8 @@
         "spacefortress-mobile.png"
       ],
       "navigation": {
-        "domContentLoadedMs": 576,
-        "loadEventMs": 576,
+        "domContentLoadedMs": 1820,
+        "loadEventMs": 1821,
         "resourceCount": 138
       }
     }
